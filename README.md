@@ -1,1 +1,1 @@
-# pr-template-demo
+Demo project
